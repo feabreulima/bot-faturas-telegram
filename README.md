@@ -20,18 +20,20 @@ Automação pessoal em Python para controle financeiro mensal. O bot recebe comp
 
 ## Estrutura do Projeto
 
+```text
 ├── bot.py               # Entrypoint do bot Telegram e fluxo de botões interativos
 ├── ia_service.py        # Cliente Gemini, prompt contextualizado e fallback de modelos
 ├── google_service.py    # Autenticação OAuth 2.0, upload no Drive e escrita no Sheets
 ├── requirements.txt     # Dependências do projeto
 ├── .env.example         # Modelo das variáveis de ambiente necessárias
 └── PRIVACY.md           # Declaração de privacidade para uso pessoal via OAuth
+```
 
 ## Configuração e Execução
 
 ### 1. Ambiente e dependências
 ```bash
-git clone [https://github.com/feabreulima/bot-faturas-telegram.git](https://github.com/feabreulima/bot-faturas-telegram.git)
+git clone https://github.com/feabreulima/bot-faturas-telegram.git
 cd bot-faturas-telegram
 python -m venv .venv
 source .venv/bin/activate
