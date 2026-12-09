@@ -10,6 +10,18 @@ Automação pessoal em Python para controle financeiro mensal. O bot recebe comp
 4. **Confirmação humana (Inline Keyboards):** Antes de gravar qualquer dado, exibe os valores extraídos no Telegram com botões para **Confirmar e Salvar**, **Trocar Conta** ou **Cancelar**.
 5. **Persistência organizada (`google_service.py`):** Cria a hierarquia `Comprovantes Faturas / Ano / Mês` no Google Drive, renomeia o arquivo no padrão `AAAA-MM-DD_Conta_R$Valor.ext` e atualiza a linha da planilha com valor, status pago (`TRUE`), data real e fórmula `=HYPERLINK`.
 
+## Demonstração
+
+**1. Análise multimodal e confirmação interativa no Telegram**
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/ec8d3064-5433-407f-b61a-de6f7d48405a" alt="Bot do Telegram exibindo comprovante analisado pela Gemini API com botões de confirmação" width="560" />
+</p>
+
+**2. Lançamento automático no Google Sheets com link direto para o Google Drive**
+
+![Planilha no Google Sheets atualizada automaticamente com valor, data, checkbox e hiperlink para o comprovante no Drive](https://github.com/user-attachments/assets/d457a7d9-d784-4933-af3a-ba78f9ec537a)
+
 ## Stack Utilizada
 
 - **Linguagem:** Python 3.14
